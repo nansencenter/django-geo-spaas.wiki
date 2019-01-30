@@ -11,3 +11,11 @@ source activate py3django
 cd /vagrant/project
 ./manage.py migrate
 ```
+
+### Update vocabularies
+Don't forget to update vocabularies to get all metadata into your database
+```
+source activate py3django
+cd /vagrant/project
+./manage.py update_vocabularies
+```
